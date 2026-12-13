@@ -28,3 +28,9 @@ data/
 # Operating system files
 .DS_Store
 Thumbs.db
+# VS Code local history and temporary backups
+.history/
+history/
+*.history
+*.history.*
+.env_*
