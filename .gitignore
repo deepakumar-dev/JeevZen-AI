@@ -17,7 +17,6 @@ data/
 *.db
 *.sqlite
 *.sqlite3
-
 # IDE files
 .vscode/
 
