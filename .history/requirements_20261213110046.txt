@@ -1,5 +1,0 @@
-streamlit
-python-dotenv
-google-genai
-pillow
-pytest
