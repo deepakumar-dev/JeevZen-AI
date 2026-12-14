@@ -4,6 +4,7 @@ from pathlib import Path
 import ipaddress
 from urllib.parse import urlsplit
 
+import streamlit as st
 from dotenv import load_dotenv
 from google import genai
 from google.genai import types
@@ -16,9 +17,19 @@ from PIL import Image
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 ENV_FILE = PROJECT_ROOT / ".env"
+
+# Load local environment variables
 load_dotenv(dotenv_path=ENV_FILE)
 
-API_KEY = (os.getenv("GEMINI_API_KEY") or "").strip()
+# First, try Streamlit Cloud Secrets
+try:
+    API_KEY = str(st.secrets["GEMINI_API_KEY"]).strip()
+except (KeyError, FileNotFoundError):
+    API_KEY = ""
+
+# If Cloud Secrets are unavailable, use local .env
+if not API_KEY:
+    API_KEY = (os.getenv("GEMINI_API_KEY") or "").strip()
 
 if not API_KEY or API_KEY.lower() in {
     "your_gemini_api_key_here",
@@ -26,7 +37,8 @@ if not API_KEY or API_KEY.lower() in {
     "your_api_key",
 }:
     raise RuntimeError(
-        "Gemini API key is not configured. Add GEMINI_API_KEY to the project .env file."
+        "Gemini API key is not configured. "
+        "Add GEMINI_API_KEY to Streamlit Secrets or the local .env file."
     )
 
 client = genai.Client(api_key=API_KEY)
