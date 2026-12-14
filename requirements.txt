@@ -3,3 +3,5 @@ python-dotenv
 google-genai
 pillow
 pytest
+reportlab
+uharfbuzz

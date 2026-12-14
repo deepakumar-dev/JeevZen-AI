@@ -3,9 +3,10 @@
 __pycache__/
 *.py[cod]
 
-# Virtual environment
+# Virtual environments
 .venv/
 venv/
+env/
 
 # Environment variables and secrets
 .env
@@ -17,19 +18,26 @@ data/
 *.db
 *.sqlite
 *.sqlite3
+
 # IDE files
 .vscode/
 
 # Test cache
 .pytest_cache/
 .coverage
+htmlcov/
 
 # Operating system files
 .DS_Store
 Thumbs.db
+desktop.ini
+
 # VS Code local history and temporary backups
 .history/
-history/
 *.history
 *.history.*
-.env_*
+
+JeevShield_English_Test.pdf
+JeevShield_Tamil_Test.pdf
+
+assets/fonts/Noto_Sans_Tamil/

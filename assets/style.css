@@ -9,18 +9,18 @@
     background:
         radial-gradient(
             ellipse at 75% 12%,
-            rgba(160, 0, 30, 0.38),
+            rgba(255, 35, 105, 0.32),
             transparent 43%
         ),
         radial-gradient(
             ellipse at 12% 75%,
-            rgba(100, 0, 20, 0.22),
+            rgba(255, 70, 125, 0.20),
             transparent 45%
         ),
         linear-gradient(
             135deg,
             #08090c 0%,
-            #21070d 48%,
+            #20232b 48%,
             #09090c 100%
         );
 
@@ -58,7 +58,7 @@ section[data-testid="stSidebar"] {
             180deg,
             #080a0d,
             #101114 75%,
-            #16090a
+            #191d24
         );
 
     border-right: 1px solid rgba(239, 35, 48, 0.38);
@@ -235,9 +235,9 @@ div[data-testid="stSelectbox"] > div > div {
         ),
         linear-gradient(
             110deg,
-            #3b0711,
-            #17060b 52%,
-            #5b0a19
+            #242832,
+            #171c25 52%,
+            #292d38
         );
 
     box-shadow:
@@ -1016,4 +1016,1852 @@ div[data-testid="stSelectbox"] > div > div {
         animation: none !important;
         transition: none !important;
     }
+}
+
+
+/* ABOUT PAGE — concise project information */
+.about-info-card {
+    padding: 20px;
+    margin: 16px 0;
+    border-radius: 15px;
+    border: 1px solid rgba(0, 230, 90, 0.32);
+    background: linear-gradient(145deg, rgba(35, 16, 22, 0.96), rgba(10, 13, 15, 0.98));
+}
+.about-info-card p,
+.about-disclaimer p {
+    color: #d1d1d1;
+    font-size: 13px;
+    line-height: 1.75;
+    margin: 8px 0 0;
+}
+.about-section-label {
+    color: #00ed69;
+    font-size: 11px;
+    font-weight: 900;
+    letter-spacing: 1.6px;
+    margin-bottom: 8px;
+}
+.developer-card {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 20px;
+    margin: 18px 0;
+    border-radius: 15px;
+    border: 1px solid rgba(239, 53, 68, 0.55);
+    background: linear-gradient(120deg, rgba(90, 8, 22, 0.65), rgba(12, 14, 17, 0.98));
+}
+.developer-avatar {
+    width: 54px;
+    height: 54px;
+    min-width: 54px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    color: #fff;
+    font-weight: 900;
+    background: linear-gradient(135deg, #ed1725, #710d19);
+}
+.developer-card h2 {
+    color: #fff;
+    font-size: 19px;
+    margin: 3px 0;
+}
+.developer-mark {
+    margin-left: auto;
+    font-size: 28px;
+}
+.about-disclaimer {
+    padding: 20px;
+    margin: 18px 0;
+    border-radius: 15px;
+    border: 1px solid rgba(0, 230, 90, 0.4);
+    background: linear-gradient(145deg, rgba(0, 65, 28, 0.35), #0c1210);
+}
+.footer-credit {
+    color: #c5c5c5;
+    font-size: 11px;
+    margin-top: 9px;
+}
+.footer-credit strong {
+    color: #00ed69;
+}
+
+
+
+/* =====================================================
+   SAFETY TIPS + ABOUT — RED / GREEN / DARK EXPERIENCE
+   Scoped to these pages; existing dashboard and modules remain intact.
+===================================================== */
+.safety-hero, .about-hero {
+    position: relative; overflow: hidden; display: flex; align-items: center;
+    justify-content: space-between; gap: 24px; padding: 30px;
+    margin: 12px 0 26px; border-radius: 20px;
+    border: 1px solid rgba(239,53,68,.48);
+    background:
+      radial-gradient(circle at 88% 18%, rgba(0,237,105,.12), transparent 28%),
+      linear-gradient(120deg, #3a0811 0%, #16090d 58%, #101411 100%);
+    box-shadow: 0 14px 34px rgba(0,0,0,.24);
+}
+.safety-hero-copy, .about-hero-copy { position:relative; z-index:1; max-width:790px; }
+.safety-kicker, .about-kicker {
+    color:#00ed69; font-size:.72rem; font-weight:900; letter-spacing:.15em;
+}
+.safety-hero h1, .about-hero h1 {
+    color:#fff; font-size:clamp(2rem,4vw,3.1rem); font-weight:950;
+    line-height:1.12; margin:13px 0 10px;
+}
+.safety-hero h1 span, .about-hero h1 span { color:#ff3548; }
+.safety-hero p, .about-hero p {
+    color:#d0c7ca; font-size:.98rem; line-height:1.75; max-width:700px;
+}
+.safety-hero-tags, .about-badges { display:flex; flex-wrap:wrap; gap:9px; margin-top:18px; }
+.safety-hero-tags span, .about-badges span {
+    border:1px solid rgba(0,237,105,.38); background:rgba(0,237,105,.08);
+    color:#eafff2; padding:7px 12px; border-radius:999px; font-size:.76rem; font-weight:750;
+}
+.safety-hero-mark, .about-hero-shield {
+    flex:0 0 120px; width:120px; height:120px; display:flex; align-items:center;
+    justify-content:center; border-radius:28px; font-size:4rem;
+    color:#00ed69; border:1px solid rgba(255,53,72,.65);
+    background:linear-gradient(145deg,rgba(255,35,55,.22),rgba(0,237,105,.08));
+    box-shadow:0 0 30px rgba(255,35,55,.14), inset 0 0 24px rgba(0,237,105,.06);
+}
+.safety-topic-card, .about-purpose-card, .about-module-card {
+    min-height:190px; height:100%; padding:20px; margin:0 0 12px;
+    border-radius:17px; border:1px solid rgba(255,255,255,.12);
+    background:linear-gradient(145deg,rgba(255,55,115,.22),rgba(12,15,16,.98));
+    transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease;
+}
+.safety-topic-card:hover, .about-purpose-card:hover, .about-module-card:hover {
+    transform:translateY(-3px); border-color:rgba(0,237,105,.55);
+    box-shadow:0 12px 26px rgba(0,0,0,.2),0 0 18px rgba(0,237,105,.07);
+}
+.safety-topic-icon, .about-card-icon {
+    width:46px; height:46px; display:flex; align-items:center; justify-content:center;
+    border-radius:14px; font-size:1.45rem; margin-bottom:12px;
+    background:rgba(0,237,105,.11); border:1px solid rgba(0,237,105,.25);
+}
+.safety-topic-label, .about-developer-label {
+    color:#00ed69; font-size:.68rem; font-weight:900; letter-spacing:.13em;
+    text-transform:uppercase; margin-bottom:6px;
+}
+.safety-topic-card h3, .about-purpose-card h3, .about-module-card h3,
+.about-workflow-step h3 { color:#fff; font-size:1rem; font-weight:850; margin:5px 0 9px; }
+.safety-topic-card p, .about-purpose-card p, .about-module-card p,
+.about-workflow-step p { color:#c7c0c2; font-size:.84rem; line-height:1.7; margin:0; }
+div[data-testid="stExpander"] {
+    border:1px solid rgba(0,237,105,.25) !important;
+    border-radius:12px !important; background:rgba(0,237,105,.025);
+}
+.about-purpose-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:13px; }
+.about-purpose-card { min-height:205px; margin:0; }
+.about-module-card { min-height:185px; margin:0 0 12px; }
+.about-card-accent { width:42px; height:3px; margin-top:15px; border-radius:5px; background:linear-gradient(90deg,#ff3548,#00ed69); }
+.about-workflow-step {
+    display:flex; align-items:flex-start; gap:16px; padding:15px 17px; margin:10px 0;
+    border:1px solid rgba(255,255,255,.10); border-left:3px solid #00ed69;
+    border-radius:13px; background:linear-gradient(100deg,rgba(0,237,105,.06),rgba(255,65,125,.13));
+}
+.about-step-number {
+    flex:0 0 42px; width:42px; height:42px; display:flex; align-items:center;
+    justify-content:center; border-radius:12px; color:#fff; font-weight:950;
+    background:linear-gradient(145deg,#f02b40,#8d1022); box-shadow:0 5px 14px rgba(239,35,48,.2);
+}
+.about-workflow-step h3 { margin:1px 0 5px; }
+.about-tech-grid { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:10px; }
+.about-tech-item {
+    display:flex; flex-direction:column; gap:7px; padding:16px 12px; text-align:center;
+    border:1px solid rgba(239,53,68,.3); border-radius:13px;
+    background:linear-gradient(145deg,rgba(255,65,125,.15),rgba(0,237,105,.035));
+}
+.about-tech-item strong { color:#fff; font-size:.76rem; letter-spacing:.04em; }
+.about-tech-item span { color:#aaa; font-size:.72rem; }
+.about-developer {
+    display:flex; align-items:center; gap:16px; padding:20px; margin:24px 0 12px;
+    border:1px solid rgba(239,53,68,.5); border-radius:17px;
+    background:linear-gradient(110deg,rgba(255,55,115,.20),rgba(0,237,105,.045),rgba(10,12,13,.95));
+}
+.about-developer-mark {
+    flex:0 0 58px; width:58px; height:58px; display:flex; align-items:center;
+    justify-content:center; border-radius:50%; color:#fff; font-weight:950; font-size:1.1rem;
+    background:linear-gradient(145deg,#f02b40,#ff477d); border:2px solid rgba(0,237,105,.55);
+}
+.about-developer h2 { color:#fff; font-size:1.25rem; margin:2px 0 4px; }
+.about-developer p { color:#bdb5b8; font-size:.8rem; margin:0; }
+.about-developer-shield { margin-left:auto; font-size:2rem; color:#00ed69; }
+@media (max-width:800px) {
+    .safety-hero, .about-hero { padding:22px; }
+    .safety-hero-mark, .about-hero-shield { flex-basis:76px; width:76px; height:76px; font-size:2.5rem; }
+    .about-purpose-grid { grid-template-columns:1fr; }
+    .about-tech-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+}
+@media (max-width:520px) {
+    .safety-hero-mark, .about-hero-shield { display:none; }
+    .about-developer-shield { display:none; }
+}
+
+
+
+/* Compact developer credit on the About page */
+.about-developer-compact {
+    padding: 11px 16px !important;
+    margin: 18px 0 8px !important;
+    min-height: 0;
+    background: linear-gradient(100deg, rgba(255,65,105,.10), rgba(0,237,105,.035), rgba(20,22,28,.55)) !important;
+}
+.about-developer-compact h2 {
+    font-size: .88rem !important;
+    font-weight: 750 !important;
+    margin: 1px 0 0 !important;
+}
+.about-developer-compact .about-developer-label {
+    font-size: .58rem !important;
+    margin-bottom: 2px !important;
+}
+.about-developer-compact .about-developer-shield {
+    font-size: 1.25rem !important;
+}
+
+
+/* Featured developer identity: stronger name emphasis without a giant panel */
+.about-developer-featured {
+    align-items: center !important;
+    gap: 15px !important;
+    padding: 15px 20px !important;
+    margin: 22px 0 10px !important;
+    border: 1px solid rgba(255, 50, 120, .82) !important;
+    border-left: 4px solid #00ff91 !important;
+    border-radius: 15px !important;
+    background:
+        radial-gradient(ellipse at 0% 50%, rgba(255, 35, 115, .28), transparent 55%),
+        linear-gradient(100deg, rgba(255, 35, 115, .12), rgba(0, 255, 145, .07), rgba(16, 22, 30, .92)) !important;
+    box-shadow: 0 0 18px rgba(255, 35, 115, .22), 0 0 16px rgba(0, 255, 145, .10) !important;
+}
+.about-developer-featured .about-developer-mark {
+    flex: 0 0 48px !important;
+    width: 48px !important;
+    height: 48px !important;
+    font-size: .95rem !important;
+    border: 2px solid #00ff91 !important;
+    background: linear-gradient(145deg, #ff174f, #ff4f9a) !important;
+    box-shadow: 0 0 16px rgba(255, 35, 115, .48) !important;
+}
+.about-developer-featured .about-developer-label {
+    color: #00ff91 !important;
+    font-size: .66rem !important;
+    letter-spacing: .15em !important;
+    margin-bottom: 3px !important;
+}
+.about-developer-featured h2 {
+    color: #ffffff !important;
+    font-size: 1.34rem !important;
+    line-height: 1.2 !important;
+    font-weight: 950 !important;
+    letter-spacing: .01em !important;
+    margin: 0 0 3px !important;
+    text-shadow: 0 0 13px rgba(255, 55, 130, .55) !important;
+}
+.about-developer-featured p {
+    color: #dce5ed !important;
+    font-size: .74rem !important;
+    margin: 0 !important;
+}
+.about-developer-featured .about-developer-shield {
+    font-size: 1.55rem !important;
+    color: #00ff91 !important;
+    filter: drop-shadow(0 0 8px rgba(0,255,145,.65));
+}
+
+/* Compact neon frame around the dashboard's security-check heading */
+.dashboard-security-heading {
+    position: relative;
+    overflow: hidden;
+    display: inline-flex;
+    flex-direction: column;
+    gap: 3px;
+    max-width: 100%;
+    padding: 10px 17px 11px;
+    margin: 18px 0 13px;
+    border: 1px solid rgba(255, 45, 125, .92);
+    border-left: 3px solid #00ff91;
+    border-radius: 12px;
+    background: linear-gradient(100deg, rgba(255, 35, 115, .17), rgba(0, 255, 145, .08), rgba(16, 22, 30, .72));
+    box-shadow: 0 0 12px rgba(255, 35, 115, .36), 0 0 18px rgba(0, 255, 145, .13), inset 0 0 14px rgba(255, 35, 115, .10);
+}
+.dashboard-security-heading .dashboard-section-title {
+    font-size: 1.02rem !important;
+    margin: 0 !important;
+}
+.dashboard-security-heading .dashboard-section-copy {
+    font-size: .76rem !important;
+    margin: 0 !important;
+}
+@media (max-width: 600px) {
+    .dashboard-security-heading { padding: 8px 12px; }
+    .about-developer-featured h2 { font-size: 1.12rem !important; }
+    .about-developer-featured .about-developer-mark { width: 42px !important; height: 42px !important; flex-basis: 42px !important; }
+}
+
+
+/* BRIGHT NEON RED / GREEN PALETTE — avoid burgundy and dark-red fills */
+.stApp {
+    background:
+        radial-gradient(ellipse at 78% 14%, rgba(255, 45, 115, .25), transparent 42%),
+        radial-gradient(ellipse at 12% 76%, rgba(255, 85, 145, .16), transparent 46%),
+        linear-gradient(135deg, #10151d 0%, #20242d 52%, #111820 100%) !important;
+}
+.hero-panel {
+    background:
+        radial-gradient(ellipse at 78% 50%, rgba(255, 35, 105, .48), transparent 52%),
+        linear-gradient(110deg, #252a35, #171d27 52%, #30313c) !important;
+}
+.safety-topic-card, .about-purpose-card, .about-module-card, .about-tech-item {
+    background: linear-gradient(145deg, rgba(255, 55, 120, .19), rgba(0, 255, 145, .075), rgba(22, 28, 38, .94)) !important;
+    border-color: rgba(255, 65, 130, .58) !important;
+}
+.about-workflow-step {
+    background: linear-gradient(100deg, rgba(255, 55, 120, .15), rgba(0, 255, 145, .07), rgba(22, 28, 38, .75)) !important;
+}
+.about-developer, .about-developer-featured {
+    background: linear-gradient(105deg, rgba(255, 55, 120, .23), rgba(0, 255, 145, .075), rgba(22, 28, 38, .92)) !important;
+}
+
+/* Security analytics: five distinct neon number cards */
+.analytics-metric-card {
+    position:relative;
+    overflow:hidden;
+    min-height:118px;
+    padding:13px 12px 11px;
+    border-radius:15px;
+    border:1px solid rgba(255,255,255,.18);
+    background:#202631;
+    box-shadow:0 7px 20px rgba(0,0,0,.20);
+}
+.analytics-metric-top {
+    display:flex;
+    align-items:center;
+    gap:6px;
+    min-height:25px;
+    color:#f7f9fc;
+    font-size:.64rem;
+    font-weight:850;
+    letter-spacing:.045em;
+}
+.analytics-metric-top span:first-child { font-size:1rem; }
+.analytics-metric-value {
+    font-size:2rem;
+    line-height:1.15;
+    font-weight:950;
+    color:#fff;
+    margin:8px 0 4px;
+    text-shadow:0 0 13px currentColor;
+}
+.analytics-metric-foot { color:#d2d9e3; font-size:.62rem; }
+.metric-total { border:1px solid #ff4d91; background:linear-gradient(145deg,rgba(255,50,125,.34),rgba(255,50,125,.08) 68%,#202631); box-shadow:0 0 15px rgba(255,50,125,.20); }
+.metric-total .analytics-metric-value { color:#ff83b2; }
+.metric-high { border:1px solid #ff4a5e; background:linear-gradient(155deg,rgba(255,35,75,.30),rgba(255,35,75,.07) 72%,#202631); }
+.metric-high .analytics-metric-value { color:#ff6579; }
+.metric-medium { border:1px solid #ffb347; background:linear-gradient(135deg,rgba(255,179,71,.26),rgba(255,179,71,.06) 72%,#202631); }
+.metric-medium .analytics-metric-value { color:#ffc36b; }
+.metric-low { border:1px solid #00ff91; background:linear-gradient(145deg,rgba(0,255,145,.22),rgba(0,255,145,.05) 72%,#202631); }
+.metric-low .analytics-metric-value { color:#50ffb1; }
+.metric-other { border:1px solid #6bc9ff; background:linear-gradient(135deg,rgba(70,180,255,.23),rgba(70,180,255,.05) 72%,#202631); }
+.metric-other .analytics-metric-value { color:#83d5ff; }
+
+/* Activity overview: individual visual identities for each number card */
+.activity-stat-card {
+    position:relative;
+    overflow:hidden;
+    min-height:158px;
+    padding:16px 15px !important;
+    border-radius:16px !important;
+    background:#202631 !important;
+}
+.activity-stat-card .activity-stat-icon {
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    width:38px;
+    height:38px;
+    border-radius:12px;
+    margin-bottom:10px;
+    font-size:1.15rem;
+}
+.activity-stat-card .dashboard-stat-value {
+    font-size:2.05rem;
+    margin-top:7px;
+}
+.activity-stat-line {
+    position:absolute;
+    left:0;
+    bottom:0;
+    width:100%;
+    height:4px;
+}
+.activity-total { border:1px solid #ff4d91 !important; background:linear-gradient(145deg,rgba(255,50,125,.27),rgba(25,31,42,.96) 75%) !important; }
+.activity-total .activity-stat-icon { background:rgba(255,70,140,.20); border:1px solid #ff6da5; }
+.activity-total .dashboard-stat-value { color:#ff83b2; }
+.activity-total .activity-stat-line { background:linear-gradient(90deg,#ff315f,#ff8abb); box-shadow:0 0 13px #ff477d; }
+.activity-message { border:1px solid #00ff91 !important; background:linear-gradient(145deg,rgba(0,255,145,.20),rgba(25,31,42,.96) 75%) !important; }
+.activity-message .activity-stat-icon { background:rgba(0,255,145,.17); border:1px solid #00ff91; }
+.activity-message .dashboard-stat-value { color:#50ffb1; }
+.activity-message .activity-stat-line { background:linear-gradient(90deg,#00d978,#7dffca); box-shadow:0 0 13px #00ed91; }
+.activity-link { border:1px solid #62caff !important; background:linear-gradient(145deg,rgba(70,180,255,.21),rgba(25,31,42,.96) 75%) !important; }
+.activity-link .activity-stat-icon { background:rgba(70,180,255,.17); border:1px solid #62caff; }
+.activity-link .dashboard-stat-value { color:#83d5ff; }
+.activity-link .activity-stat-line { background:linear-gradient(90deg,#299fff,#8be0ff); box-shadow:0 0 13px #45b9ff; }
+.activity-job { border:1px solid #ffb347 !important; background:linear-gradient(145deg,rgba(255,179,71,.22),rgba(25,31,42,.96) 75%) !important; }
+.activity-job .activity-stat-icon { background:rgba(255,179,71,.17); border:1px solid #ffb347; }
+.activity-job .dashboard-stat-value { color:#ffc36b; }
+.activity-job .activity-stat-line { background:linear-gradient(90deg,#ff9d32,#ffe09a); box-shadow:0 0 13px #ffb347; }
+
+/* Remove the vertical separator beside the hero shield at every breakpoint */
+.dashboard-hero-shield { border-left:0 !important; }
+
+
+/* Light background specifically for the Security Analytics section heading */
+.security-analytics-heading {
+    display:block;
+    width:100%;
+    box-sizing:border-box;
+    margin:20px 0 16px;
+    padding:15px 19px;
+    border:1px solid rgba(255, 75, 130, .42);
+    border-left:4px solid #ff477e;
+    border-radius:14px;
+    background:linear-gradient(105deg, #fff0f5 0%, #ffe4ed 58%, #f1fff8 100%);
+    box-shadow:0 5px 18px rgba(255, 70, 125, .12);
+}
+.security-analytics-heading-title {
+    color:#24202a;
+    font-size:1.22rem;
+    line-height:1.3;
+    font-weight:900;
+    letter-spacing:.01em;
+    margin:0 0 4px;
+}
+.security-analytics-heading-copy {
+    color:#554752;
+    font-size:.82rem;
+    line-height:1.5;
+    font-weight:550;
+    margin:0;
+}
+
+
+/* =========================================================
+   FINAL PROFESSIONAL THEME OVERRIDES
+   Neutral charcoal / slate background — no maroon surfaces
+   ========================================================= */
+
+/* Application-wide background */
+.stApp,
+[data-testid="stAppViewContainer"],
+[data-testid="stMain"],
+[data-testid="stMainBlockContainer"],
+.main {
+    background: #151b24 !important;
+    color: #f4f7fb !important;
+}
+.stApp {
+    background:
+        radial-gradient(ellipse at 88% 8%, rgba(255, 54, 105, .10), transparent 34%),
+        radial-gradient(ellipse at 8% 92%, rgba(0, 220, 145, .055), transparent 35%),
+        linear-gradient(135deg, #151b24 0%, #1d2632 52%, #121820 100%) !important;
+}
+[data-testid="stHeader"] {
+    background: rgba(18, 24, 32, .96) !important;
+}
+[data-testid="stSidebar"],
+[data-testid="stSidebar"] > div {
+    background: #111923 !important;
+}
+.block-container {
+    background: transparent !important;
+}
+
+/* Neutralise older burgundy/maroon panels across the app */
+.dashboard-panel,
+.js-analysis-shell,
+.hero-panel,
+.safety-topic-card,
+.about-purpose-card,
+.about-module-card,
+.about-tech-item,
+.about-workflow-step {
+    background-color: #202b38 !important;
+}
+.js-analysis-shell {
+    background:
+        radial-gradient(ellipse at 92% 4%, rgba(255, 70, 115, .12), transparent 34%),
+        linear-gradient(135deg, #202b38 0%, #1a2531 100%) !important;
+    border-color: rgba(255, 75, 115, .42) !important;
+}
+.hero-panel {
+    background:
+        radial-gradient(ellipse at 82% 45%, rgba(255, 65, 110, .20), transparent 48%),
+        linear-gradient(110deg, #202b38, #18232f 58%, #202b38) !important;
+}
+
+/* Remove neon glow from analytics numbers: crisp, readable figures */
+.analytics-metric-value,
+.activity-stat-card .dashboard-stat-value {
+    text-shadow: none !important;
+    filter: none !important;
+    font-weight: 900 !important;
+}
+.analytics-metric-value { color: #ffffff !important; }
+.metric-total .analytics-metric-value { color: #ff9fbe !important; }
+.metric-high .analytics-metric-value { color: #ff8d96 !important; }
+.metric-medium .analytics-metric-value { color: #ffd18a !important; }
+.metric-low .analytics-metric-value { color: #7cf0b8 !important; }
+.metric-other .analytics-metric-value { color: #9bdcff !important; }
+
+/* Security heading: red border on every side, no green edge */
+.dashboard-security-heading {
+    border: 2px solid #ff405f !important;
+    border-left: 2px solid #ff405f !important;
+    background: linear-gradient(110deg, rgba(255, 64, 95, .13), rgba(32, 43, 56, .96)) !important;
+    box-shadow: 0 0 12px rgba(255, 64, 95, .18) !important;
+}
+
+/* Five analysis cards — each gets a different visual identity */
+.dashboard-module-card {
+    background: #202b38 !important;
+    box-shadow: 0 8px 22px rgba(0, 0, 0, .20) !important;
+    border-width: 1.5px !important;
+}
+.dashboard-module-card::before,
+.dashboard-module-card::after {
+    pointer-events: none;
+}
+.dashboard-module-card::before {
+    width: 132px !important;
+    height: 132px !important;
+    right: -58px !important;
+    top: -68px !important;
+    opacity: .72;
+}
+.dashboard-module-card::after {
+    height: 3px !important;
+    box-shadow: none !important;
+}
+.dashboard-module-card .dashboard-module-icon {
+    box-shadow: none !important;
+}
+
+/* Message — rose red with a soft corner glow */
+.dashboard-module-card.module-card-0 {
+    border-color: #ff6385 !important;
+    background: linear-gradient(145deg, #3b2634 0%, #26303c 76%) !important;
+}
+.dashboard-module-card.module-card-0::before {
+    border-color: rgba(255, 99, 133, .75) !important;
+    box-shadow: 0 0 0 13px rgba(255, 99, 133, .06) !important;
+}
+.dashboard-module-card.module-card-0::after {
+    background: linear-gradient(90deg, #ff6385, #ff9ab0) !important;
+}
+.dashboard-module-card.module-card-0 .dashboard-module-icon {
+    background: rgba(255, 99, 133, .16) !important;
+    border: 1px solid #ff6385 !important;
+}
+
+/* Screenshot — cool violet / slate with diagonal corner motif */
+.dashboard-module-card.module-card-1 {
+    border-color: #a78bfa !important;
+    background: linear-gradient(135deg, #29283e 0%, #24303d 78%) !important;
+}
+.dashboard-module-card.module-card-1::before {
+    border: 2px dashed rgba(167, 139, 250, .72) !important;
+    border-radius: 24px !important;
+    transform: rotate(35deg);
+}
+.dashboard-module-card.module-card-1::after {
+    background: linear-gradient(90deg, #8b7cf6, #c4b5fd) !important;
+}
+.dashboard-module-card.module-card-1 .dashboard-module-icon {
+    background: rgba(167, 139, 250, .16) !important;
+    border: 1px solid #a78bfa !important;
+}
+
+/* Link — teal with a linked-ring motif */
+.dashboard-module-card.module-card-2 {
+    border-color: #36d6c2 !important;
+    background: linear-gradient(145deg, #1d3940 0%, #22313d 78%) !important;
+}
+.dashboard-module-card.module-card-2::before {
+    border: 3px double rgba(54, 214, 194, .68) !important;
+    border-radius: 50% !important;
+    box-shadow: 0 0 0 10px rgba(54, 214, 194, .07) !important;
+}
+.dashboard-module-card.module-card-2::after {
+    background: linear-gradient(90deg, #20bfae, #79f0dd) !important;
+}
+.dashboard-module-card.module-card-2 .dashboard-module-icon {
+    background: rgba(54, 214, 194, .14) !important;
+    border: 1px solid #36d6c2 !important;
+}
+
+/* Job scam — warm amber with a framed corner */
+.dashboard-module-card.module-card-3 {
+    border-color: #ffbd59 !important;
+    background: linear-gradient(145deg, #403526 0%, #29313b 78%) !important;
+}
+.dashboard-module-card.module-card-3::before {
+    border: 2px dashed rgba(255, 189, 89, .72) !important;
+    border-radius: 12px !important;
+    transform: rotate(18deg);
+}
+.dashboard-module-card.module-card-3::after {
+    background: linear-gradient(90deg, #f59e0b, #ffd18a) !important;
+}
+.dashboard-module-card.module-card-3 .dashboard-module-icon {
+    background: rgba(255, 189, 89, .14) !important;
+    border: 1px solid #ffbd59 !important;
+}
+
+/* Voice — fresh green with a soft circular pulse */
+.dashboard-module-card.module-card-4 {
+    border-color: #43d995 !important;
+    background: linear-gradient(145deg, #1d3b34 0%, #24313c 78%) !important;
+}
+.dashboard-module-card.module-card-4::before {
+    border: 2px solid rgba(67, 217, 149, .72) !important;
+    border-radius: 50% !important;
+    box-shadow: 0 0 0 9px rgba(67, 217, 149, .07), 0 0 0 19px rgba(67, 217, 149, .035) !important;
+}
+.dashboard-module-card.module-card-4::after {
+    background: linear-gradient(90deg, #21bd79, #8af0bd) !important;
+}
+.dashboard-module-card.module-card-4 .dashboard-module-icon {
+    background: rgba(67, 217, 149, .14) !important;
+    border: 1px solid #43d995 !important;
+}
+
+/* Keep card titles and descriptions crisp and consistent */
+.dashboard-module-name { color: #ffffff !important; }
+.dashboard-module-desc { color: #d2dbe5 !important; }
+.dashboard-module-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 26px rgba(0, 0, 0, .27) !important;
+}
+
+
+/* =========================================================
+   NEUTRAL CHARCOAL SLATE BACKGROUND — NO BLUE / PURPLE TINT
+   Keep the red + green JeevShield identity.
+   ========================================================= */
+
+.stApp,
+[data-testid="stAppViewContainer"],
+[data-testid="stMain"],
+[data-testid="stMainBlockContainer"],
+.main {
+    background-color: #202020 !important;
+    color: #f5f5f5 !important;
+}
+
+.stApp {
+    background:
+        radial-gradient(ellipse at 82% 8%, rgba(255, 55, 75, .12), transparent 36%),
+        radial-gradient(ellipse at 8% 92%, rgba(0, 235, 125, .055), transparent 34%),
+        linear-gradient(135deg, #181818 0%, #252525 52%, #1b1b1b 100%) !important;
+}
+
+[data-testid="stAppViewContainer"],
+[data-testid="stMain"],
+[data-testid="stMainBlockContainer"],
+.block-container {
+    background-color: transparent !important;
+}
+
+[data-testid="stHeader"] {
+    background: rgba(22, 22, 22, .97) !important;
+}
+
+[data-testid="stSidebar"],
+[data-testid="stSidebar"] > div {
+    background: #171717 !important;
+}
+
+/* Neutralise blue/slate undertones in common application panels */
+.dashboard-panel,
+.js-analysis-shell,
+.hero-panel,
+.safety-topic-card,
+.about-purpose-card,
+.about-module-card,
+.about-tech-item,
+.about-workflow-step {
+    background-color: #292929 !important;
+}
+
+.js-analysis-shell {
+    background:
+        radial-gradient(ellipse at 92% 4%, rgba(255, 65, 85, .13), transparent 34%),
+        linear-gradient(135deg, #292929 0%, #202020 100%) !important;
+    border-color: rgba(255, 75, 95, .42) !important;
+}
+
+.hero-panel {
+    background:
+        radial-gradient(ellipse at 82% 45%, rgba(255, 55, 80, .18), transparent 48%),
+        linear-gradient(110deg, #292929, #202020 58%, #292929) !important;
+}
+
+/* Keep card designs distinct without blue or purple surfaces */
+.dashboard-module-card.module-card-0 {
+    background: linear-gradient(145deg, #382326 0%, #292929 78%) !important;
+}
+.dashboard-module-card.module-card-1 {
+    border-color: #ff765e !important;
+    background: linear-gradient(135deg, #3a2925 0%, #292929 78%) !important;
+}
+.dashboard-module-card.module-card-1::before {
+    border: 2px dashed rgba(255, 118, 94, .72) !important;
+    border-radius: 24px !important;
+    transform: rotate(35deg);
+}
+.dashboard-module-card.module-card-1::after {
+    background: linear-gradient(90deg, #ff765e, #ffc08a) !important;
+}
+.dashboard-module-card.module-card-1 .dashboard-module-icon {
+    background: rgba(255, 118, 94, .14) !important;
+    border: 1px solid #ff765e !important;
+}
+
+.dashboard-module-card.module-card-2 {
+    background: linear-gradient(145deg, #20332d 0%, #292929 78%) !important;
+}
+.dashboard-module-card.module-card-3 {
+    background: linear-gradient(145deg, #393024 0%, #292929 78%) !important;
+}
+.dashboard-module-card.module-card-4 {
+    background: linear-gradient(145deg, #20352b 0%, #292929 78%) !important;
+}
+
+/* Remove any inherited purple/blue tint from generic page containers */
+[data-testid="stVerticalBlockBorderWrapper"],
+[data-testid="stExpander"],
+[data-testid="stForm"] {
+    background-color: transparent !important;
+}
+
+
+/* =========================================================
+   ALL-PAGES STATIC BACKDROP
+   Decorative charcoal + red/green ambient rings.
+   Applies to Message, Screenshot, Link, Job and Voice pages
+   as well as the dashboard. No blue, purple or maroon.
+   ========================================================= */
+
+:root {
+    --js-bg-base: #202020;
+    --js-bg-panel: #292929;
+    --js-accent-red: #ff405f;
+    --js-accent-green: #00eb7d;
+}
+
+/* Static layered background across the full application */
+.stApp,
+[data-testid="stAppViewContainer"] {
+    background-color: var(--js-bg-base) !important;
+    background-image:
+        radial-gradient(ellipse at 78% 18%, rgba(255, 64, 95, .19) 0%, rgba(255, 64, 95, .075) 19%, transparent 43%),
+        radial-gradient(ellipse at 14% 78%, rgba(0, 235, 125, .105) 0%, rgba(0, 235, 125, .035) 22%, transparent 46%),
+        radial-gradient(ellipse at 52% 108%, rgba(255, 95, 125, .11) 0%, transparent 42%),
+        linear-gradient(135deg, #1d1d1d 0%, #252525 48%, #1c1c1c 100%) !important;
+    background-attachment: fixed !important;
+}
+
+/* Main content gets a soft designed atmosphere instead of plain black */
+[data-testid="stMain"] {
+    position: relative !important;
+    isolation: isolate;
+    background: transparent !important;
+}
+[data-testid="stMain"]::before {
+    content: "";
+    position: fixed;
+    z-index: -1;
+    pointer-events: none;
+    inset: 72px 2% 5% 22%;
+    border-radius: 34px;
+    background:
+        radial-gradient(ellipse at 82% 14%, transparent 0 20%, rgba(255, 64, 95, .17) 20.2%, transparent 20.7% 27%, rgba(255, 64, 95, .09) 27.2%, transparent 27.7%),
+        radial-gradient(ellipse at 12% 82%, transparent 0 16%, rgba(0, 235, 125, .11) 16.2%, transparent 16.8% 23%, rgba(0, 235, 125, .055) 23.2%, transparent 23.8%);
+    opacity: .9;
+}
+
+/* Keep page content readable above the decorative backdrop */
+[data-testid="stMainBlockContainer"],
+.block-container {
+    position: relative;
+    z-index: 1;
+    background: transparent !important;
+}
+
+/* Consistent neutral charcoal surfaces for forms and analysis sections */
+[data-testid="stForm"],
+[data-testid="stVerticalBlockBorderWrapper"] {
+    background: rgba(41, 41, 41, .70) !important;
+    border-color: rgba(255, 255, 255, .10) !important;
+    border-radius: 16px;
+}
+
+/* Form controls: readable charcoal, with red focus treatment */
+.stTextInput input,
+.stTextArea textarea,
+.stSelectbox div[data-baseweb="select"] > div,
+.stFileUploader section {
+    background-color: rgba(37, 37, 37, .94) !important;
+    color: #f5f5f5 !important;
+    border-color: rgba(255, 255, 255, .20) !important;
+}
+.stTextInput input:focus,
+.stTextArea textarea:focus {
+    border-color: var(--js-accent-red) !important;
+    box-shadow: 0 0 0 1px var(--js-accent-red), 0 0 14px rgba(255, 64, 95, .16) !important;
+}
+
+/* Sidebar stays darker and neutral, not blue tinted */
+[data-testid="stSidebar"],
+[data-testid="stSidebar"] > div {
+    background: linear-gradient(180deg, #171717 0%, #202020 100%) !important;
+}
+
+/* Keep alert/info banners in a warm neutral palette */
+[data-testid="stAlert"] {
+    background: rgba(45, 43, 35, .90) !important;
+    border: 1px solid rgba(255, 190, 80, .35) !important;
+    color: #f5e6bf !important;
+}
+
+/* Soft static red/green accent line at the top of each analysis page */
+[data-testid="stMain"] .analysis-page-accent {
+    height: 3px;
+    width: 100%;
+    margin: 0 0 18px;
+    border-radius: 99px;
+    background: linear-gradient(90deg, #ff405f 0%, #ff8b75 48%, #00eb7d 100%);
+    box-shadow: 0 0 12px rgba(255, 64, 95, .20);
+}
+
+
+/* =========================================================
+   BRIGHT DESIGNED BACKGROUND — ALL APPLICATION PAGES
+   Light warm-grey canvas with decorative red/green geometry.
+   No dark black, maroon, blue or purple page backgrounds.
+   ========================================================= */
+
+:root {
+    --js-page: #edf0ed;
+    --js-page-soft: #e4e9e4;
+    --js-ink: #252a27;
+    --js-red: #f04452;
+    --js-green: #0caf68;
+}
+
+/* Main canvas: bright, patterned and consistent on every page */
+html, body,
+.stApp,
+[data-testid="stAppViewContainer"],
+[data-testid="stMain"],
+[data-testid="stMainBlockContainer"],
+.main {
+    background-color: var(--js-page) !important;
+    color: var(--js-ink) !important;
+}
+
+.stApp {
+    background-image:
+        radial-gradient(circle at 12% 16%, rgba(240, 68, 82, .16) 0 2px, transparent 3px),
+        radial-gradient(circle at 88% 22%, rgba(12, 175, 104, .15) 0 3px, transparent 4px),
+        radial-gradient(ellipse at 0% 100%, rgba(12, 175, 104, .13), transparent 36%),
+        radial-gradient(ellipse at 100% 0%, rgba(240, 68, 82, .15), transparent 38%),
+        repeating-radial-gradient(circle at 92% 78%, transparent 0 42px, rgba(240, 68, 82, .075) 43px 45px, transparent 46px 82px),
+        repeating-linear-gradient(135deg, rgba(12, 175, 104, .025) 0 1px, transparent 1px 18px),
+        linear-gradient(135deg, #f1f3f0 0%, #e6ebe7 52%, #f4f2ef 100%) !important;
+    background-attachment: fixed !important;
+}
+
+[data-testid="stMain"],
+[data-testid="stMainBlockContainer"],
+.block-container {
+    background: transparent !important;
+}
+
+[data-testid="stHeader"] {
+    background: rgba(237, 240, 237, .92) !important;
+}
+
+/* Designed sidebar to match the brighter main canvas */
+[data-testid="stSidebar"],
+[data-testid="stSidebar"] > div {
+    background:
+        radial-gradient(circle at 8% 12%, rgba(240, 68, 82, .11), transparent 28%),
+        radial-gradient(circle at 92% 88%, rgba(12, 175, 104, .12), transparent 30%),
+        repeating-radial-gradient(circle at 100% 0%, transparent 0 34px, rgba(240, 68, 82, .055) 35px 37px, transparent 38px 68px),
+        linear-gradient(160deg, #e4e9e5 0%, #dce3de 100%) !important;
+    border-right: 1px solid rgba(240, 68, 82, .25) !important;
+}
+
+/* Dark text on the light page canvas for readable analysis pages */
+[data-testid="stMain"] p,
+[data-testid="stMain"] label,
+[data-testid="stMain"] .stMarkdown,
+[data-testid="stMain"] [data-testid="stCaptionContainer"] {
+    color: #303733;
+}
+
+[data-testid="stSidebar"] p,
+[data-testid="stSidebar"] span,
+[data-testid="stSidebar"] label {
+    color: #28312c;
+}
+
+/* Keep branded hero and module cards intentionally colourful */
+.dashboard-hero,
+.dashboard-hero-full,
+.dashboard-module-card,
+.dashboard-security-heading,
+.security-analytics-heading,
+.about-developer-card,
+.about-hero,
+.safety-hero {
+    isolation: isolate;
+}
+
+/* Analysis page form surfaces: light frosted panels with red/green detail */
+[data-testid="stForm"],
+[data-testid="stFileUploader"],
+[data-testid="stExpander"],
+[data-testid="stAlert"],
+[data-testid="stVerticalBlockBorderWrapper"] {
+    border-color: rgba(240, 68, 82, .25) !important;
+}
+
+[data-testid="stTextInput"] input,
+[data-testid="stTextArea"] textarea,
+[data-testid="stSelectbox"] div[data-baseweb="select"] > div,
+[data-testid="stNumberInput"] input {
+    background: rgba(255, 255, 255, .88) !important;
+    color: #252a27 !important;
+    border: 1px solid rgba(240, 68, 82, .35) !important;
+    border-radius: 10px !important;
+}
+
+[data-testid="stFileUploader"] section {
+    background: rgba(255, 255, 255, .72) !important;
+    border: 1px dashed rgba(12, 175, 104, .65) !important;
+    border-radius: 14px !important;
+}
+
+/* Main analysis buttons remain red; secondary success actions remain green */
+[data-testid="stMain"] .stButton > button,
+[data-testid="stMain"] button[kind="primary"] {
+    border: 1px solid #ed4653 !important;
+    background: linear-gradient(105deg, #f04452, #ff765f) !important;
+    color: #ffffff !important;
+    box-shadow: 0 5px 15px rgba(240, 68, 82, .20) !important;
+}
+
+/* Decorative light halo around page content, without covering controls */
+[data-testid="stMain"] > div {
+    position: relative;
+    z-index: 0;
+}
+
+
+/* =========================================================
+   FIX: REMOVE WHITE / PALE PANELS THAT HIDE TEXT
+   Use designed charcoal-green surfaces with red/green details.
+   ========================================================= */
+
+/* Restore a rich, visible application canvas */
+html, body,
+.stApp,
+[data-testid="stAppViewContainer"],
+[data-testid="stMain"],
+[data-testid="stMainBlockContainer"],
+.main {
+    background-color: #18211f !important;
+    color: #f5f8f6 !important;
+}
+
+.stApp {
+    background:
+        radial-gradient(ellipse at 88% 12%, rgba(255, 55, 85, .22), transparent 36%),
+        radial-gradient(ellipse at 8% 88%, rgba(0, 255, 130, .16), transparent 38%),
+        repeating-radial-gradient(circle at 100% 0%, transparent 0 42px, rgba(0, 255, 130, .10) 43px 45px, transparent 46px 82px),
+        repeating-radial-gradient(circle at 0% 100%, transparent 0 52px, rgba(255, 55, 85, .09) 53px 55px, transparent 56px 96px),
+        linear-gradient(135deg, #18211f 0%, #26332e 48%, #192320 100%) !important;
+    background-attachment: fixed !important;
+}
+
+[data-testid="stMain"],
+[data-testid="stMainBlockContainer"],
+.block-container {
+    background: transparent !important;
+}
+
+[data-testid="stHeader"] {
+    background: rgba(20, 29, 27, .96) !important;
+}
+
+/* Designed dark-green sidebar — no white sidebar */
+[data-testid="stSidebar"],
+[data-testid="stSidebar"] > div {
+    background:
+        radial-gradient(ellipse at 10% 8%, rgba(0, 255, 130, .17), transparent 35%),
+        radial-gradient(ellipse at 95% 90%, rgba(255, 55, 85, .13), transparent 34%),
+        repeating-radial-gradient(circle at 100% 0%, transparent 0 34px, rgba(0, 255, 130, .07) 35px 37px, transparent 38px 68px),
+        linear-gradient(160deg, #14241f 0%, #1b2d26 55%, #17231f 100%) !important;
+    border-right: 1px solid rgba(0, 255, 130, .45) !important;
+}
+
+/* Replace white input / upload / select surfaces with readable dark panels */
+[data-testid="stTextInput"] input,
+[data-testid="stTextArea"] textarea,
+[data-testid="stSelectbox"] div[data-baseweb="select"] > div,
+[data-testid="stNumberInput"] input,
+[data-testid="stDateInput"] input {
+    background: linear-gradient(145deg, #26332f, #1c2925) !important;
+    color: #f5f8f6 !important;
+    -webkit-text-fill-color: #f5f8f6 !important;
+    border: 1px solid rgba(0, 255, 130, .55) !important;
+    border-radius: 11px !important;
+    box-shadow: inset 0 0 16px rgba(0, 255, 130, .045) !important;
+}
+
+[data-testid="stTextInput"] input::placeholder,
+[data-testid="stTextArea"] textarea::placeholder {
+    color: #c5d3cc !important;
+    -webkit-text-fill-color: #c5d3cc !important;
+    opacity: 1 !important;
+}
+
+[data-testid="stFileUploader"],
+[data-testid="stFileUploader"] section {
+    background:
+        radial-gradient(ellipse at 100% 0%, rgba(255, 55, 85, .12), transparent 55%),
+        linear-gradient(145deg, #26332f, #1c2925) !important;
+    color: #f5f8f6 !important;
+    border: 1px dashed rgba(0, 255, 130, .65) !important;
+    border-radius: 14px !important;
+}
+
+[data-testid="stFileUploader"] label,
+[data-testid="stFileUploader"] span,
+[data-testid="stFileUploader"] small {
+    color: #f5f8f6 !important;
+}
+
+/* Streamlit alert/info boxes: tinted, not white */
+[data-testid="stAlert"] {
+    background: linear-gradient(100deg, rgba(0, 255, 130, .14), rgba(34, 48, 43, .96)) !important;
+    border: 1px solid rgba(0, 255, 130, .48) !important;
+    color: #f5f8f6 !important;
+}
+[data-testid="stAlert"] p,
+[data-testid="stAlert"] span {
+    color: #f5f8f6 !important;
+}
+
+/* Keep all main-page text readable against the dark designed background */
+[data-testid="stMain"] p,
+[data-testid="stMain"] label,
+[data-testid="stMain"] .stMarkdown,
+[data-testid="stMain"] [data-testid="stCaptionContainer"],
+[data-testid="stMain"] h1,
+[data-testid="stMain"] h2,
+[data-testid="stMain"] h3 {
+    color: #f5f8f6;
+}
+
+/* Consistent decorative panels across all analysis pages */
+[data-testid="stForm"],
+[data-testid="stExpander"],
+[data-testid="stVerticalBlockBorderWrapper"] {
+    background:
+        radial-gradient(ellipse at 100% 0%, rgba(255, 55, 85, .11), transparent 48%),
+        linear-gradient(145deg, rgba(39, 54, 48, .96), rgba(26, 39, 34, .98)) !important;
+    border: 1px solid rgba(0, 255, 130, .24) !important;
+    border-radius: 14px !important;
+}
+
+
+/* ==========================================================
+   JEEVSHIELD AI — FINAL GREEN / RED SHIELD DESIGN
+   Built to match the approved Job Scam Analysis reference.
+   Paste this at the END of assets/style.css.
+   ========================================================== */
+
+:root {
+    --js-bg: #142521;
+    --js-panel: #1d302e;
+    --js-panel-2: #22343a;
+    --js-green: #00f078;
+    --js-green-soft: #8dffbd;
+    --js-red: #ff2448;
+    --js-red-soft: #ff5269;
+    --js-white: #f7fbfa;
+    --js-muted: #c7d6d1;
+}
+
+/* Full application canvas: charcoal-green with red/green light rings */
+html, body, .stApp,
+[data-testid="stAppViewContainer"],
+[data-testid="stMain"],
+[data-testid="stMainBlockContainer"] {
+    background-color: var(--js-bg) !important;
+    color: var(--js-white) !important;
+}
+
+.stApp {
+    background:
+        radial-gradient(ellipse at 98% 18%, rgba(255, 36, 72, .22) 0%, transparent 30%),
+        radial-gradient(ellipse at 12% 84%, rgba(0, 240, 120, .19) 0%, transparent 34%),
+        radial-gradient(ellipse at 58% 48%, rgba(0, 240, 120, .07) 0%, transparent 42%),
+        repeating-radial-gradient(ellipse at 100% 0%, transparent 0 55px, rgba(255, 55, 82, .16) 56px 58px, transparent 59px 105px),
+        repeating-radial-gradient(ellipse at 0% 100%, transparent 0 48px, rgba(0, 240, 120, .14) 49px 51px, transparent 52px 94px),
+        linear-gradient(135deg, #142521 0%, #203330 52%, #172725 100%) !important;
+    background-attachment: fixed !important;
+}
+
+[data-testid="stMain"],
+[data-testid="stMainBlockContainer"],
+.block-container,
+[data-testid="stVerticalBlock"] {
+    background: transparent !important;
+}
+
+[data-testid="stHeader"] {
+    background: rgba(18, 31, 29, .96) !important;
+}
+
+/* Sidebar brand panel */
+section[data-testid="stSidebar"],
+[data-testid="stSidebar"] > div {
+    background:
+        radial-gradient(ellipse at 0% 0%, rgba(0, 240, 120, .17), transparent 38%),
+        radial-gradient(ellipse at 100% 100%, rgba(0, 240, 120, .13), transparent 38%),
+        repeating-radial-gradient(ellipse at 100% 100%, transparent 0 35px, rgba(0, 240, 120, .11) 36px 38px, transparent 39px 70px),
+        linear-gradient(160deg, #102d25 0%, #17352c 55%, #10271f 100%) !important;
+    border-right: 1px solid rgba(0, 240, 120, .55) !important;
+}
+
+section[data-testid="stSidebar"] > div {
+    padding: 1rem .85rem !important;
+}
+
+/* Sidebar menu controls */
+[data-testid="stSidebar"] [data-testid="stRadio"] label,
+[data-testid="stSidebar"] [data-testid="stMarkdownContainer"] p {
+    color: #f4fbf7 !important;
+}
+
+[data-testid="stSidebar"] [data-testid="stRadio"] label {
+    border-radius: 13px !important;
+    padding: 9px 12px !important;
+}
+
+[data-testid="stSidebar"] [data-testid="stRadio"] label:hover {
+    background: rgba(0, 240, 120, .13) !important;
+}
+
+/* Branded analysis heading and section cards */
+.js-analysis-shell {
+    position: relative !important;
+    overflow: hidden !important;
+    border: 1px solid rgba(0, 240, 120, .36) !important;
+    border-radius: 22px !important;
+    padding: 26px !important;
+    background:
+        radial-gradient(ellipse at 100% 0%, rgba(255, 36, 72, .20), transparent 38%),
+        radial-gradient(ellipse at 0% 100%, rgba(0, 240, 120, .12), transparent 40%),
+        linear-gradient(145deg, rgba(29, 48, 46, .97), rgba(25, 42, 43, .97)) !important;
+    box-shadow: 0 16px 42px rgba(0, 0, 0, .22), 0 0 22px rgba(0, 240, 120, .08) !important;
+}
+
+.js-analysis-kicker {
+    color: var(--js-green) !important;
+    letter-spacing: 2px !important;
+    font-weight: 900 !important;
+}
+
+.js-analysis-title {
+    color: var(--js-white) !important;
+    font-weight: 900 !important;
+}
+
+.js-analysis-note {
+    color: var(--js-muted) !important;
+}
+
+/* Inputs: dark slate-green, never white */
+[data-testid="stTextArea"] textarea,
+[data-testid="stTextInput"] input,
+[data-testid="stSelectbox"] div[data-baseweb="select"] > div,
+[data-testid="stNumberInput"] input,
+[data-testid="stDateInput"] input {
+    background: linear-gradient(135deg, #26383d, #1d3033) !important;
+    color: #f7fbfa !important;
+    -webkit-text-fill-color: #f7fbfa !important;
+    border: 1.5px solid rgba(0, 240, 120, .72) !important;
+    border-radius: 13px !important;
+    box-shadow: 0 0 12px rgba(0, 240, 120, .08), inset 0 0 15px rgba(0, 240, 120, .035) !important;
+}
+
+[data-testid="stTextArea"] textarea::placeholder,
+[data-testid="stTextInput"] input::placeholder {
+    color: #c6d5d1 !important;
+    -webkit-text-fill-color: #c6d5d1 !important;
+    opacity: 1 !important;
+}
+
+[data-testid="stTextArea"] textarea:focus,
+[data-testid="stTextInput"] input:focus {
+    border-color: var(--js-green) !important;
+    box-shadow: 0 0 0 2px rgba(0, 240, 120, .15), 0 0 20px rgba(0, 240, 120, .16) !important;
+}
+
+/* File upload and advisory messages */
+[data-testid="stFileUploader"],
+[data-testid="stFileUploader"] section {
+    background: linear-gradient(135deg, rgba(27, 52, 44, .96), rgba(31, 48, 54, .96)) !important;
+    color: var(--js-white) !important;
+    border: 1px dashed rgba(0, 240, 120, .72) !important;
+    border-radius: 15px !important;
+}
+
+[data-testid="stAlert"] {
+    background: linear-gradient(100deg, rgba(0, 240, 120, .16), rgba(20, 65, 48, .94)) !important;
+    border: 1px solid rgba(0, 240, 120, .62) !important;
+    border-radius: 14px !important;
+    color: var(--js-white) !important;
+}
+
+/* Main action buttons: bright red */
+.stButton > button,
+[data-testid="stFormSubmitButton"] > button {
+    color: #ffffff !important;
+    background: linear-gradient(100deg, #ff2448 0%, #ff3d55 55%, #e8173e 100%) !important;
+    border: 1px solid rgba(255, 130, 145, .75) !important;
+    border-radius: 13px !important;
+    font-weight: 850 !important;
+    min-height: 48px !important;
+    box-shadow: 0 7px 22px rgba(255, 36, 72, .22) !important;
+    transition: transform .18s ease, box-shadow .18s ease !important;
+}
+
+.stButton > button:hover,
+[data-testid="stFormSubmitButton"] > button:hover {
+    transform: translateY(-2px) !important;
+    box-shadow: 0 10px 26px rgba(255, 36, 72, .34) !important;
+    border-color: #ff9aaa !important;
+}
+
+/* Typography and footer */
+[data-testid="stMain"] h1,
+[data-testid="stMain"] h2,
+[data-testid="stMain"] h3,
+[data-testid="stMain"] p,
+[data-testid="stMain"] label,
+[data-testid="stMain"] [data-testid="stCaptionContainer"] {
+    color: var(--js-white);
+}
+
+.js-footer,
+.app-footer {
+    color: #d8e8e1 !important;
+    text-align: center !important;
+}
+
+.js-footer strong,
+.app-footer strong {
+    color: var(--js-green) !important;
+}
+
+/* Responsive spacing */
+@media (max-width: 900px) {
+    .block-container {
+        padding: 1rem .8rem 2rem !important;
+    }
+    .js-analysis-shell {
+        padding: 18px !important;
+    }
+}
+
+
+/* ==========================================================
+   SIDEBAR FIX — RESTORE SOLID BLACK BACKGROUND
+   Keeps every menu label clearly visible.
+   ========================================================== */
+
+section[data-testid="stSidebar"],
+section[data-testid="stSidebar"] > div,
+[data-testid="stSidebar"],
+[data-testid="stSidebar"] > div,
+[data-testid="stSidebar"] [data-testid="stSidebarContent"] {
+    background: #080b0b !important;
+    background-image: none !important;
+    color: #ffffff !important;
+    border-right: 1px solid rgba(0, 240, 120, .42) !important;
+}
+
+/* Brand name and sidebar text */
+[data-testid="stSidebar"] *,
+[data-testid="stSidebar"] p,
+[data-testid="stSidebar"] span,
+[data-testid="stSidebar"] label,
+[data-testid="stSidebar"] [data-testid="stMarkdownContainer"] {
+    color: #f5f7f6 !important;
+    opacity: 1 !important;
+}
+
+/* Menu items: readable dark cards */
+[data-testid="stSidebar"] [data-testid="stRadio"] label,
+[data-testid="stSidebar"] [role="radiogroup"] label {
+    background: #111817 !important;
+    border: 1px solid rgba(255, 255, 255, .08) !important;
+    border-radius: 12px !important;
+    color: #f5f7f6 !important;
+}
+
+/* Hover: subtle green outline */
+[data-testid="stSidebar"] [data-testid="stRadio"] label:hover,
+[data-testid="stSidebar"] [role="radiogroup"] label:hover {
+    background: #17231f !important;
+    border-color: #00f078 !important;
+}
+
+/* Selected menu item: bright red */
+[data-testid="stSidebar"] [data-testid="stRadio"] label:has(input:checked),
+[data-testid="stSidebar"] [role="radiogroup"] label:has(input:checked) {
+    background: linear-gradient(100deg, #ff2448, #d9163b) !important;
+    border: 1px solid #ff657d !important;
+    color: #ffffff !important;
+    box-shadow: 0 0 14px rgba(255, 36, 72, .22) !important;
+}
+
+/* Keep the sidebar collapse/expand control visible */
+[data-testid="stSidebar"] button,
+[data-testid="stSidebar"] [data-testid="stIconMaterial"] {
+    color: #ffffff !important;
+}
+
+
+/* ==========================================================
+   FINAL USER ADJUSTMENTS
+   1. Open analysis buttons: green
+   2. Analysis pages: designed near-black canvas
+   3. Dashboard module cards: complete, continuous borders
+   ========================================================== */
+
+/* Dark black application background with restrained red/green design rings */
+html, body, .stApp,
+[data-testid="stAppViewContainer"],
+[data-testid="stMain"],
+[data-testid="stMainBlockContainer"] {
+    background-color: #080d0d !important;
+    color: #f7fbfa !important;
+}
+
+.stApp {
+    background:
+        radial-gradient(ellipse at 96% 12%, rgba(255, 36, 72, .16) 0%, transparent 34%),
+        radial-gradient(ellipse at 5% 92%, rgba(0, 240, 120, .13) 0%, transparent 34%),
+        repeating-radial-gradient(ellipse at 100% 0%, transparent 0 74px, rgba(255, 36, 72, .075) 75px 77px, transparent 78px 145px),
+        repeating-radial-gradient(ellipse at 0% 100%, transparent 0 68px, rgba(0, 240, 120, .07) 69px 71px, transparent 72px 138px),
+        linear-gradient(135deg, #080d0d 0%, #101817 54%, #090e0e 100%) !important;
+    background-attachment: fixed !important;
+}
+
+/* Keep Streamlit's main content transparent so the designed canvas is visible */
+[data-testid="stMain"],
+[data-testid="stMainBlockContainer"],
+.block-container,
+[data-testid="stVerticalBlock"] {
+    background: transparent !important;
+}
+
+/* Open analysis and dashboard navigation buttons: green */
+[data-testid="stMain"] .stButton > button {
+    background: linear-gradient(100deg, #00a957 0%, #00d875 55%, #00a957 100%) !important;
+    border: 1px solid #75ffb5 !important;
+    color: #ffffff !important;
+    border-radius: 14px !important;
+    font-weight: 850 !important;
+    box-shadow: 0 5px 16px rgba(0, 210, 105, .18) !important;
+}
+
+[data-testid="stMain"] .stButton > button:hover {
+    background: linear-gradient(100deg, #00c46a, #18f58b) !important;
+    border-color: #b2ffd2 !important;
+    box-shadow: 0 7px 20px rgba(0, 230, 120, .28) !important;
+    transform: translateY(-1px) !important;
+}
+
+/* Complete continuous borders on all five dashboard module cards.
+   Remove corner arcs and partial underline decorations that look like gaps. */
+.dashboard-module-card,
+.dashboard-module-card.module-card-0,
+.dashboard-module-card.module-card-1,
+.dashboard-module-card.module-card-2,
+.dashboard-module-card.module-card-3,
+.dashboard-module-card.module-card-4 {
+    position: relative !important;
+    border: 1.8px solid rgba(0, 240, 120, .78) !important;
+    border-radius: 18px !important;
+    outline: none !important;
+    overflow: hidden !important;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, .24) !important;
+}
+
+/* Remove the partial corner circles / dashed arcs / bottom strips */
+.dashboard-module-card::before,
+.dashboard-module-card::after,
+.dashboard-module-card.module-card-0::before,
+.dashboard-module-card.module-card-0::after,
+.dashboard-module-card.module-card-1::before,
+.dashboard-module-card.module-card-1::after,
+.dashboard-module-card.module-card-2::before,
+.dashboard-module-card.module-card-2::after,
+.dashboard-module-card.module-card-3::before,
+.dashboard-module-card.module-card-3::after,
+.dashboard-module-card.module-card-4::before,
+.dashboard-module-card.module-card-4::after {
+    content: none !important;
+    display: none !important;
+}
+
+/* Retain distinct card fills while keeping every outline complete */
+.dashboard-module-card.module-card-0 {
+    border-color: #ff526b !important;
+    background: linear-gradient(145deg, #302027, #1a2424) !important;
+}
+.dashboard-module-card.module-card-1 {
+    border-color: #ff8b69 !important;
+    background: linear-gradient(145deg, #30251f, #1a2424) !important;
+}
+.dashboard-module-card.module-card-2 {
+    border-color: #00d9a0 !important;
+    background: linear-gradient(145deg, #17302b, #182323) !important;
+}
+.dashboard-module-card.module-card-3 {
+    border-color: #ffc45e !important;
+    background: linear-gradient(145deg, #302b1d, #1c2422) !important;
+}
+.dashboard-module-card.module-card-4 {
+    border-color: #45e69a !important;
+    background: linear-gradient(145deg, #173329, #192423) !important;
+}
+
+/* Keep icon tiles crisp without neon bloom */
+.dashboard-module-card .dashboard-module-icon {
+    box-shadow: none !important;
+}
+
+
+/* ==========================================================
+   JEEVSHIELD AI — FINAL READABILITY + BLACK PATTERNED PAGES
+   Requested:
+   - Brand name: white + red + green
+   - Analysis pages: black base with subtle decorative patterns
+   - Green information panels: clearly readable white text
+   ========================================================== */
+
+/* 1) Brand name colours: Jeev = white, Shield = red, AI = green */
+.sidebar-name,
+.sidebar-name strong,
+.sidebar-name .jeev,
+.brand-name,
+.brand-title {
+    color: #ffffff !important;
+}
+.sidebar-name span,
+.brand-name span,
+.brand-title span {
+    color: #ff354f !important;
+}
+.sidebar-name b,
+.brand-name b,
+.brand-title b {
+    color: #20ed78 !important;
+}
+
+/* Keep sidebar branding black and clear */
+[data-testid="stSidebar"] .sidebar-brand,
+[data-testid="stSidebar"] .sidebar-brand-row {
+    background: transparent !important;
+}
+[data-testid="stSidebar"] .sidebar-caption {
+    color: #dce6e2 !important;
+}
+
+/* 2) Analysis pages: black / charcoal base with subtle designed rings.
+   No full-page green, red, maroon, blue or purple wash. */
+html, body,
+.stApp,
+[data-testid="stAppViewContainer"],
+[data-testid="stMain"],
+[data-testid="stMainBlockContainer"] {
+    background-color: #080b0b !important;
+    color: #f7fbf9 !important;
+}
+.stApp {
+    background:
+        radial-gradient(ellipse at 92% 8%, rgba(255, 42, 70, .13) 0%, transparent 30%),
+        radial-gradient(ellipse at 7% 92%, rgba(0, 225, 112, .10) 0%, transparent 32%),
+        repeating-radial-gradient(ellipse at 100% 0%, transparent 0 88px, rgba(255, 55, 78, .055) 89px 91px, transparent 92px 166px),
+        repeating-radial-gradient(ellipse at 0% 100%, transparent 0 76px, rgba(0, 230, 125, .05) 77px 79px, transparent 80px 150px),
+        linear-gradient(135deg, #080b0b 0%, #101615 55%, #090d0d 100%) !important;
+    background-attachment: fixed !important;
+}
+[data-testid="stMain"],
+[data-testid="stMainBlockContainer"],
+.block-container {
+    background: transparent !important;
+}
+
+/* Subtle dark panels for analysis content */
+.js-analysis-shell,
+[data-testid="stForm"],
+[data-testid="stVerticalBlockBorderWrapper"],
+[data-testid="stExpander"] {
+    background:
+        radial-gradient(ellipse at 100% 0%, rgba(255, 45, 72, .075), transparent 42%),
+        radial-gradient(ellipse at 0% 100%, rgba(0, 220, 115, .055), transparent 45%),
+        linear-gradient(145deg, #151b1a, #101514) !important;
+    color: #f5f8f6 !important;
+}
+
+/* 3) Make green information / instruction boxes readable.
+   Target Streamlit alerts and custom green info panels. */
+[data-testid="stAlert"],
+[data-testid="stAlert"] *,
+[data-testid="stAlert"] p,
+[data-testid="stAlert"] span,
+[data-testid="stAlert"] div,
+.js-info-box,
+.js-info-box *,
+.info-box,
+.info-box *,
+.analysis-info,
+.analysis-info *,
+.security-notice,
+.security-notice * {
+    color: #ffffff !important;
+    -webkit-text-fill-color: #ffffff !important;
+    opacity: 1 !important;
+    text-shadow: none !important;
+}
+[data-testid="stAlert"] {
+    background: linear-gradient(105deg, #123d2b 0%, #164d35 52%, #12352a 100%) !important;
+    border: 1.5px solid #20e879 !important;
+    border-radius: 14px !important;
+}
+.js-info-box,
+.info-box,
+.analysis-info,
+.security-notice {
+    background: linear-gradient(105deg, #123d2b, #164d35) !important;
+    border: 1.5px solid #20e879 !important;
+    border-radius: 14px !important;
+}
+
+/* Ensure headings, labels and help text remain visible on black pages */
+[data-testid="stMain"] h1,
+[data-testid="stMain"] h2,
+[data-testid="stMain"] h3,
+[data-testid="stMain"] p,
+[data-testid="stMain"] label,
+[data-testid="stMain"] [data-testid="stCaptionContainer"],
+[data-testid="stMain"] [data-testid="stMarkdownContainer"] {
+    color: #f4f8f6 !important;
+}
+
+/* Inputs retain dark fill and readable text */
+[data-testid="stTextArea"] textarea,
+[data-testid="stTextInput"] input,
+[data-testid="stSelectbox"] div[data-baseweb="select"] > div {
+    background: #171e1d !important;
+    color: #ffffff !important;
+    -webkit-text-fill-color: #ffffff !important;
+    border-color: rgba(0, 230, 125, .68) !important;
+}
+[data-testid="stTextArea"] textarea::placeholder,
+[data-testid="stTextInput"] input::placeholder {
+    color: #cbd6d1 !important;
+    -webkit-text-fill-color: #cbd6d1 !important;
+    opacity: 1 !important;
+}
+
+
+/* ==========================================================
+   ONLY TWO FINAL CHANGES
+   1. Dashboard brand: Jeev white / Shield red / AI green
+   2. Close all card and panel borders with visible neon outlines
+   ========================================================== */
+
+/* 1) Dashboard header wordmark */
+.dashboard-hero h1,
+.dashboard-hero-full h1,
+.dashboard-hero-title,
+.dashboard-title,
+.dashboard-brand,
+.dashboard-brand-name {
+    color: #ffffff !important;
+    -webkit-text-fill-color: #ffffff !important;
+}
+
+/* "Shield" is the red span; "AI" is the green bold segment */
+.dashboard-hero h1 span,
+.dashboard-hero-full h1 span,
+.dashboard-hero-title span,
+.dashboard-title span,
+.dashboard-brand span,
+.dashboard-brand-name span {
+    color: #ff405f !important;
+    -webkit-text-fill-color: #ff405f !important;
+}
+.dashboard-hero h1 b,
+.dashboard-hero-full h1 b,
+.dashboard-hero-title b,
+.dashboard-title b,
+.dashboard-brand b,
+.dashboard-brand-name b,
+.dashboard-hero h1 strong,
+.dashboard-hero-full h1 strong,
+.dashboard-hero-title strong,
+.dashboard-title strong,
+.dashboard-brand strong,
+.dashboard-brand-name strong {
+    color: #28f28a !important;
+    -webkit-text-fill-color: #28f28a !important;
+}
+
+/* 2) Full, continuous neon borders — no missing sides or open corners.
+   Keep existing panel backgrounds, spacing, and layout unchanged. */
+.dashboard-hero,
+.dashboard-hero-full,
+.dashboard-module-card,
+.dashboard-security-heading,
+.security-analytics-heading,
+.dashboard-panel,
+.feature-card,
+.about-info-card,
+.about-purpose-card,
+.about-module-card,
+.about-tech-item,
+.about-developer,
+.about-developer-featured,
+.safety-topic-card,
+.js-analysis-shell,
+[data-testid="stForm"],
+[data-testid="stExpander"],
+[data-testid="stVerticalBlockBorderWrapper"],
+[data-testid="stFileUploader"] {
+    box-sizing: border-box !important;
+    border-style: solid !important;
+    border-width: 1.5px !important;
+    border-radius: 16px !important;
+}
+
+/* Make all four edges explicit and continuously visible */
+.dashboard-hero,
+.dashboard-hero-full,
+.dashboard-module-card,
+.dashboard-security-heading,
+.security-analytics-heading,
+.dashboard-panel,
+.feature-card,
+.about-info-card,
+.about-purpose-card,
+.about-module-card,
+.about-tech-item,
+.about-developer,
+.about-developer-featured,
+.safety-topic-card,
+.js-analysis-shell,
+[data-testid="stForm"],
+[data-testid="stExpander"],
+[data-testid="stVerticalBlockBorderWrapper"],
+[data-testid="stFileUploader"] {
+    border-top-color: #ff5578 !important;
+    border-right-color: #35f29a !important;
+    border-bottom-color: #ff5578 !important;
+    border-left-color: #35f29a !important;
+}
+
+/* Ensure module card pseudo decorations cannot cover or interrupt edges */
+.dashboard-module-card {
+    position: relative !important;
+    overflow: hidden !important;
+}
+.dashboard-module-card::before,
+.dashboard-module-card::after {
+    pointer-events: none !important;
+}
+
+
+/* ==========================================================
+   FINAL PRECISE FIX FROM THE TWO REFERENCE SCREENSHOTS
+   Dashboard wordmark: Jeev (white), Shield (red), AI (green)
+   Voice upload: complete, continuous outer border
+   ========================================================== */
+
+/* Dashboard title uses the exact three requested colour segments */
+.dashboard-title {
+    color: #ffffff !important;
+    -webkit-text-fill-color: #ffffff !important;
+}
+.dashboard-title span {
+    color: #ff354f !important;
+    -webkit-text-fill-color: #ff354f !important;
+}
+.dashboard-title b {
+    color: #20ed78 !important;
+    -webkit-text-fill-color: #20ed78 !important;
+}
+
+/* Voice Analysis upload area: complete solid frame on all four sides */
+[data-testid="stFileUploader"] {
+    display: block !important;
+    box-sizing: border-box !important;
+    width: 100% !important;
+    border: 2px solid #ff536f !important;
+    border-radius: 18px !important;
+    padding: 14px !important;
+    background: linear-gradient(145deg, #101715 0%, #111313 100%) !important;
+    box-shadow:
+        0 0 0 1px rgba(0, 240, 120, .28),
+        0 0 16px rgba(255, 55, 90, .10),
+        inset 0 0 14px rgba(0, 240, 120, .045) !important;
+}
+
+/* Keep the inner drag-and-drop control distinct, with all edges visible */
+[data-testid="stFileUploader"] section {
+    box-sizing: border-box !important;
+    width: 100% !important;
+    border: 1.5px dashed #35e990 !important;
+    border-radius: 14px !important;
+    background: #171d1a !important;
+    color: #f7fbf9 !important;
+}
+
+/* Readable upload instructions and file details */
+[data-testid="stFileUploader"] label,
+[data-testid="stFileUploader"] span,
+[data-testid="stFileUploader"] small,
+[data-testid="stFileUploader"] p {
+    color: #f4f7f5 !important;
+    -webkit-text-fill-color: #f4f7f5 !important;
+}
+
+
+/* ==========================================================
+   FINAL OVERRIDE: REMOVE WHITE WIDGET / UPLOAD BACKGROUNDS
+   Keep the existing black theme, neon red/green borders and
+   all existing page layouts. Only widget surfaces are changed.
+   ========================================================== */
+
+/* Text fields, dropdowns, date/time fields and number inputs */
+[data-testid="stTextInput"] input,
+[data-testid="stTextArea"] textarea,
+[data-testid="stNumberInput"] input,
+[data-testid="stDateInput"] input,
+[data-testid="stTimeInput"] input,
+[data-testid="stSelectbox"] div[data-baseweb="select"] > div,
+[data-testid="stMultiSelect"] div[data-baseweb="select"] > div {
+    background: #11151b !important;
+    background-color: #11151b !important;
+    color: #f5f7fa !important;
+    -webkit-text-fill-color: #f5f7fa !important;
+    border: 1px solid rgba(0, 238, 125, .72) !important;
+    border-radius: 11px !important;
+    box-shadow: inset 0 0 12px rgba(0, 238, 125, .045) !important;
+}
+
+/* File upload outer area and inner drop zone */
+[data-testid="stFileUploader"],
+[data-testid="stFileUploader"] section,
+[data-testid="stFileUploader"] [data-testid="stFileUploaderDropzone"] {
+    background: #11151b !important;
+    background-color: #11151b !important;
+    color: #f5f7fa !important;
+    border: 1.5px solid #35e990 !important;
+    border-radius: 14px !important;
+    box-shadow: inset 0 0 14px rgba(0, 238, 125, .04) !important;
+}
+
+/* The Browse files / Upload button inside Streamlit uploader */
+[data-testid="stFileUploader"] button,
+[data-testid="stFileUploader"] button[kind],
+[data-testid="stFileUploader"] [data-testid="stBaseButton-secondary"] {
+    background: #20262e !important;
+    background-color: #20262e !important;
+    color: #ffffff !important;
+    -webkit-text-fill-color: #ffffff !important;
+    border: 1px solid #ff526d !important;
+    border-radius: 9px !important;
+    box-shadow: 0 0 10px rgba(255, 62, 95, .16) !important;
+}
+
+/* Upload labels, file names, helper text and placeholders */
+[data-testid="stFileUploader"] label,
+[data-testid="stFileUploader"] span,
+[data-testid="stFileUploader"] small,
+[data-testid="stFileUploader"] p,
+[data-testid="stFileUploader"] section div,
+[data-testid="stFileUploader"] section button span,
+[data-testid="stTextInput"] input::placeholder,
+[data-testid="stTextArea"] textarea::placeholder {
+    color: #e8edf2 !important;
+    -webkit-text-fill-color: #e8edf2 !important;
+    opacity: 1 !important;
+}
+
+/* Dropdown menu and options: dark instead of white */
+div[data-baseweb="popover"],
+div[data-baseweb="popover"] ul,
+div[data-baseweb="menu"],
+div[data-baseweb="menu"] ul,
+li[role="option"] {
+    background: #151a21 !important;
+    color: #f5f7fa !important;
+}
+li[role="option"]:hover,
+li[role="option"][aria-selected="true"] {
+    background: #26332f !important;
+    color: #ffffff !important;
+}
+
+/* Radio / checkbox labels and widget wrappers stay transparent */
+[data-testid="stRadio"],
+[data-testid="stCheckbox"],
+[data-testid="stWidgetLabel"],
+[data-testid="stForm"] {
+    background: transparent !important;
+    color: #f5f7fa !important;
+}
+
+/* Remove pale backgrounds from any remaining BaseWeb input wrappers */
+[data-baseweb="input"],
+[data-baseweb="textarea"],
+[data-baseweb="select"] > div,
+[data-baseweb="datepicker"] {
+    background: #11151b !important;
+    color: #f5f7fa !important;
+}
+
+/* Preserve designed primary action buttons; avoid turning them white */
+[data-testid="stMain"] .stButton > button,
+[data-testid="stMain"] button[kind="primary"] {
+    color: #ffffff !important;
+    -webkit-text-fill-color: #ffffff !important;
 }
