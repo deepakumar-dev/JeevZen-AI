@@ -12,7 +12,7 @@ jobs:
     steps:
       - name: Check JeevShield AI
         run: |
-          curl -L --max-time 60 --retry 2 --retry-delay 10 \
+          curl -sS --max-time 60 \
             -o /dev/null \
             -w "HTTP Status: %{http_code}\n" \
             https://jeevshield-ai.streamlit.app/
