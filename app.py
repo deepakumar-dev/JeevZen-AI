@@ -35,7 +35,7 @@ from services.url_security import inspect_url
 # =====================================================
 
 st.set_page_config(
-    page_title="JeevShield AI | AI Scam Detection & Digital Safety",
+    page_title="JeevZen AI | AI Scam Detection & Digital Safety",
     page_icon="🛡️",
     layout="wide",
     initial_sidebar_state="expanded",
@@ -44,7 +44,7 @@ st.set_page_config(
 try:
     initialize_database()
 except Exception as error:
-    st.error("Unable to initialize the JeevShield database.")
+    st.error("Unable to initialize the JeevZen database.")
     st.exception(error)
     st.stop()
 
@@ -992,7 +992,7 @@ def display_pdf_download(
                 "data": pdf_bytes,
                 "language": pdf_language,
                 "filename": (
-                    f"JeevShield_AI_{safe_module}_"
+                    f"JeevZen_AI_{safe_module}_"
                     f"{pdf_language}_Report.pdf"
                 ),
                 "report_signature": report_signature,
@@ -1060,7 +1060,7 @@ def run_analysis(
             return
 
         with st.spinner(
-            f"JeevShield AI is analysing {module.lower()}..."
+            f"JeevZen AI is analysing {module.lower()}..."
         ):
 
             result = function(
@@ -1265,7 +1265,7 @@ with st.sidebar:
         </div>
 
         <div class="sidebar-footer">
-            JeevShield AI<br>
+            JeevZen AI<br>
             Your Digital Safety Companion
         </div>
     """)
@@ -1386,12 +1386,12 @@ if selected_page == "Dashboard":
         <div class="dashboard-hero dashboard-hero-full">
             <div class="dashboard-hero-content">
                 <div class="dashboard-kicker">● YOUR DIGITAL SAFETY WORKSPACE</div>
-                <h1 class="dashboard-title">JeevShield <span>AI</span></h1>
+                <h1 class="dashboard-title">JeevZen <span>AI</span></h1>
                 <div class="dashboard-subtitle">
     AI-Powered Scam Detection &amp; Digital Safety Assistant
 </div>
 <div class="dashboard-copy">
-    JeevShield AI helps you identify and understand potential online scams,
+    JeevZen AI helps you identify and understand potential online scams,
     phishing links, suspicious SMS and WhatsApp messages, fake job offers,
     screenshots and voice recordings. Get AI-assisted security analysis
     and practical safety recommendations in English and Tamil.
@@ -1418,7 +1418,7 @@ if selected_page == "Dashboard":
         <div class="dashboard-security-heading">
             <div class="dashboard-security-heading-glow"></div>
             <div class="dashboard-section-title">Start a security check</div>
-            <div class="dashboard-section-copy">Choose the type of content you want JeevShield AI to inspect.</div>
+            <div class="dashboard-section-copy">Choose the type of content you want JeevZen AI to inspect.</div>
         </div>
     """)
 
@@ -1513,7 +1513,7 @@ if selected_page == "Dashboard":
         <div class="security-analytics-heading">
             <div class="security-analytics-heading-title">📈 Security Analytics</div>
             <div class="security-analytics-heading-copy">
-                Database-backed trends from your saved JeevShield AI analyses.
+                Database-backed trends from your saved JeevZen AI analyses.
             </div>
         </div>
     """)
@@ -1939,7 +1939,7 @@ elif selected_page == "Analysis History":
 
     section_heading(
         "◷ Analysis History",
-        "Search, filter and reopen reports saved in your JeevShield database.",
+        "Search, filter and reopen reports saved in your JeevZen database.",
     )
 
     # Load available filter choices from the saved database records.
@@ -2260,7 +2260,7 @@ elif selected_page == "About":
     """)
 
     section_heading(
-        "Why JeevShield AI exists",
+        "Why JeevZen AI exists",
         "A practical awareness tool for everyday digital interactions.",
     )
     render_html("""
@@ -2327,7 +2327,7 @@ elif selected_page == "About":
 
     with st.expander("Important limitations and responsible use", expanded=False):
         st.write(
-            "JeevShield AI provides AI-assisted guidance and basic URL structure checks. "
+            "JeevZen AI provides AI-assisted guidance and basic URL structure checks. "
             "It does not guarantee that a message, caller, file or website is safe or fraudulent. "
             "A URL structure check does not visit the website or provide live domain reputation. "
             "Do not use an AI result as the sole basis for financial, legal or emergency decisions. "
@@ -2340,7 +2340,7 @@ elif selected_page == "About":
             <div class="about-developer-details">
                 <div class="about-developer-label">PROJECT DEVELOPER</div>
                 <h2>Deepa Kumar M</h2>
-                <p>Creator of JeevShield AI · Digital Safety &amp; AI Project</p>
+                <p>Creator of JeevZen AI · Digital Safety &amp; AI Project</p>
             </div>
             <div class="about-developer-shield">🛡️</div>
         </section>

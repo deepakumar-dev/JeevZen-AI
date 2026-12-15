@@ -1,11 +1,11 @@
-# JeevShield AI
+# JeevZen AI
 
 Multimodal AI-Powered Scam Detection
 and Digital Safety Assistant.
 
 ## Project Overview
 
-JeevShield AI helps users analyse
+JeevZen AI helps users analyse
 suspicious messages, screenshots,
 URLs, job offers and voice recordings.
 

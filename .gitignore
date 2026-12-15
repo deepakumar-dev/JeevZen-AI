@@ -1,3 +1,8 @@
+# Generated PDF test files
+JeevShield_English_Test.pdf
+JeevShield_Tamil_Test.pdf
+JeevZen_English_Test.pdf
+JeevZen_Tamil_Test.pdf
 
 # Python cache
 __pycache__/
@@ -37,7 +42,9 @@ desktop.ini
 *.history
 *.history.*
 
-JeevShield_English_Test.pdf
-JeevShield_Tamil_Test.pdf
+# JeevZen AI PDF test files
+JeevZen_English_Test.pdf
+JeevZen_Tamil_Test.pdf
 
+# Tamil fonts
 assets/fonts/Noto_Sans_Tamil/

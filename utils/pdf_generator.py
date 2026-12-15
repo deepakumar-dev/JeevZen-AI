@@ -22,7 +22,7 @@ from reportlab.platypus import (
 )
 
 # =====================================================
-# JEEVSHIELD AI CONFIGURATION
+# JEEVZEN AI CONFIGURATION
 # =====================================================
 
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -90,7 +90,7 @@ def register_tamil_font():
 
     try:
         font = TTFont(
-            "JeevShieldTamil",
+            "JeevZenTamil",
             TAMIL_FONT_PATH,
             shapable=True,
         )
@@ -206,8 +206,8 @@ def create_styles(language):
 
         register_tamil_font()
 
-        body_font = "JeevShieldTamil"
-        heading_font = "JeevShieldTamil"
+        body_font = "JeevZenTamil"
+        heading_font = "JeevZenTamil"
         shaping_enabled = 1
 
     else:
@@ -318,7 +318,7 @@ def draw_shield(canvas, x, y, size=13 * mm):
 
 
 # =====================================================
-# RED AND GREEN JEEVSHIELD WORDMARK
+# RED AND GREEN JEEVZEN WORDMARK
 # =====================================================
 
 def draw_brand_name(canvas, x, y):
@@ -334,10 +334,10 @@ def draw_brand_name(canvas, x, y):
     )
 
     canvas.setFillColor(GREEN)
-    canvas.drawString(x, y, "Shield")
+    canvas.drawString(x, y, "Zen")
 
     x += pdfmetrics.stringWidth(
-        "Shield", "Helvetica-Bold", 21
+        "Zen", "Helvetica-Bold", 21
     ) + 5
 
     canvas.setFillColor(RED)
@@ -439,12 +439,12 @@ def draw_page_chrome(
 
     if language == "Tamil":
 
-        canvas.setFont("JeevShieldTamil", 8)
+        canvas.setFont("JeevZenTamil", 8)
 
         canvas.drawString(
             20 * mm,
             11 * mm,
-            f"JeevShield AI | {report_id}",
+            f"JeevZen AI | {report_id}",
         )
 
         canvas.drawRightString(
@@ -461,7 +461,7 @@ def draw_page_chrome(
         canvas.drawString(
             20 * mm,
             11 * mm,
-            f"JeevShield AI | {report_id}",
+            f"JeevZen AI | {report_id}",
         )
 
         canvas.drawRightString(
@@ -841,7 +841,7 @@ def generate_pdf_report(
     url_security_result=None,
 ) -> bytes:
     """
-    Generate a complete JeevShield AI PDF report.
+    Generate a complete JeevZen AI PDF report.
 
     URL security details are optional and are included
     only when url_security_result is supplied for Link Analysis.
@@ -875,8 +875,8 @@ def generate_pdf_report(
         leftMargin=20 * mm,
         topMargin=35 * mm,
         bottomMargin=25 * mm,
-        title="JeevShield AI Security Analysis Report",
-        author="JeevShield AI",
+        title="JeevZen AI Security Analysis Report",
+        author="JeevZen AI",
     )
 
     styles = create_styles(pdf_language)

@@ -12,7 +12,7 @@ from PIL import Image
 
 
 # ==================================================
-# JEEVSHIELD AI - GEMINI CONFIGURATION
+# JEEVZEN AI - GEMINI CONFIGURATION
 # ==================================================
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
@@ -249,7 +249,7 @@ def analyze_message(
     message = _validate_text_length(message, "Message", MAX_TEXT_CHARS)
 
     prompt = f"""
-You are JeevShield AI, a digital scam detection assistant.
+You are JeevZen AI, a digital scam detection assistant.
 
 Analyse the supplied message.
 
@@ -313,7 +313,7 @@ def analyze_screenshot(
         raise ValueError("Image dimensions are too large. Maximum is 20 megapixels.")
 
     prompt = f"""
-You are JeevShield AI, a multimodal digital scam
+You are JeevZen AI, a multimodal digital scam
 detection assistant.
 
 Analyse the uploaded screenshot carefully.
@@ -499,7 +499,7 @@ def analyze_link(
     )
 
     prompt = f"""
-You are JeevShield AI, a digital scam detection assistant.
+You are JeevZen AI, a digital scam detection assistant.
 
 Analyse the supplied URL using only its visible structure
 and the indicators provided.
@@ -562,7 +562,7 @@ def analyze_job_offer(
     )
 
     prompt = f"""
-You are JeevShield AI, a digital safety assistant
+You are JeevZen AI, a digital safety assistant
 specialising in job and recruitment scam detection.
 
 Analyse the supplied job offer or recruitment message.
@@ -662,7 +662,7 @@ def analyze_voice(
         )
 
     prompt = f"""
-You are JeevShield AI, a digital safety assistant
+You are JeevZen AI, a digital safety assistant
 specialising in voice-based scam detection.
 
 Analyse the uploaded audio recording carefully.
@@ -751,7 +751,7 @@ def translate_report(
         return report.strip()
 
     prompt = f"""
-You are translating a completed JeevShield AI digital-safety analysis report.
+You are translating a completed JeevZen AI digital-safety analysis report.
 
 Translate the report from {source_language} into {target_language}.
 

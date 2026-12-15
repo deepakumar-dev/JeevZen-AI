@@ -1,3 +1,12 @@
+"""
+JeevZen AI - URL Security Analysis
+
+Multimodal AI-Powered Scam Detection
+and Digital Safety Assistant.
+
+This module performs local, rule-based URL inspection.
+It does not visit websites or verify live domain reputation.
+"""
 import ipaddress
 import re
 from urllib.parse import urlsplit

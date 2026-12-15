@@ -1,4 +1,3 @@
-
 from utils.pdf_generator import generate_pdf_report
 
 # English test
@@ -41,7 +40,7 @@ for language, report in [
         module_name=f"{language} Test"
     )
 
-    filename = f"JeevShield_{language}_Test.pdf"
+    filename = f"JeevZen_{language}_Test.pdf"
 
     with open(filename, "wb") as pdf_file:
         pdf_file.write(pdf_bytes)
