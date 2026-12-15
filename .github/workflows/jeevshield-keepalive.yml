@@ -1,5 +1,5 @@
 
-name: JeevShield AI Availability Check
+name: JeevZen AI Availability Check
 
 on:
   schedule:
@@ -10,9 +10,9 @@ jobs:
   check-app:
     runs-on: ubuntu-latest
     steps:
-      - name: Check JeevShield AI
+      - name: Check JeevZen AI
         run: |
           curl -sS --max-time 60 \
             -o /dev/null \
             -w "HTTP Status: %{http_code}\n" \
-            https://jeevshield-ai.streamlit.app/
+            https://jeevzen-ai.streamlit.app/
