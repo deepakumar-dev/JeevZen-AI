@@ -785,7 +785,7 @@ def display_analysis_result(
                 <span class="js-shield-icon">🛡️</span>
 
                 <span class="js-analysis-kicker">
-                    JEEVSHIELD AI · {safe_title}
+                    JEEVZEN AI · {safe_title}
                 </span>
 
             </div>
@@ -1221,7 +1221,7 @@ with st.sidebar:
                 <span class="sidebar-shield">🛡️</span>
 
                 <span class="sidebar-name">
-                    Jeev<span>Shield</span> <b>AI</b>
+                    Jeev<span>Zen</span> <b>AI</b>
                 </span>
 
             </div>
@@ -2078,7 +2078,7 @@ elif selected_page == "Safety Tips":
     render_html("""
         <section class="safety-hero">
             <div class="safety-hero-copy">
-                <div class="safety-kicker">JEEVSHIELD AI · STAY ONE STEP AHEAD</div>
+                <div class="safety-kicker">JEEVZEN AI · STAY ONE STEP AHEAD</div>
                 <h1>Make every <span>click safer.</span></h1>
                 <p>Explore practical guidance, recognise common warning signs and build safer digital habits.</p>
                 <div class="safety-hero-tags">
@@ -2246,7 +2246,7 @@ elif selected_page == "About":
     render_html("""
         <section class="about-hero">
             <div class="about-hero-copy">
-                <div class="about-kicker">THE PROJECT · JEEVSHIELD AI</div>
+                <div class="about-kicker">THE PROJECT · JEEVZEN AI</div>
                 <h1>Digital safety, <span>made clearer.</span></h1>
                 <p>A multimodal AI-powered scam detection and digital safety assistant designed to help people examine suspicious digital content and understand safer next steps.</p>
                 <div class="about-badges">
@@ -2418,7 +2418,7 @@ render_html("""
     <div class="app-footer">
 
         <div class="footer-brand">
-            Jeev<span>Shield</span> AI 🛡️
+            Jeev<span>Zen</span> AI 🛡️
         </div>
 
         <div class="footer-description">
