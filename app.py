@@ -35,7 +35,7 @@ from services.url_security import inspect_url
 # =====================================================
 
 st.set_page_config(
-    page_title="JeevShield AI | Digital Safety",
+    page_title="JeevShield AI | AI Scam Detection & Digital Safety",
     page_icon="🛡️",
     layout="wide",
     initial_sidebar_state="expanded",
@@ -1386,13 +1386,16 @@ if selected_page == "Dashboard":
         <div class="dashboard-hero dashboard-hero-full">
             <div class="dashboard-hero-content">
                 <div class="dashboard-kicker">● YOUR DIGITAL SAFETY WORKSPACE</div>
-                <div class="dashboard-title">JeevShield <span>AI</span></div>
-                <div class="dashboard-subtitle">Multimodal Scam Detection &amp; Digital Safety Assistant</div>
-                <div class="dashboard-copy">
-                    Examine suspicious messages, screenshots, website links, recruitment offers
-                    and voice recordings. Understand warning signs and choose safer next steps
-                    with AI-assisted analysis.
-                </div>
+                <h1 class="dashboard-title">JeevShield <span>AI</span></h1>
+                <div class="dashboard-subtitle">
+    AI-Powered Scam Detection &amp; Digital Safety Assistant
+</div>
+<div class="dashboard-copy">
+    JeevShield AI helps you identify and understand potential online scams,
+    phishing links, suspicious SMS and WhatsApp messages, fake job offers,
+    screenshots and voice recordings. Get AI-assisted security analysis
+    and practical safety recommendations in English and Tamil.
+</div>
                 <div class="dashboard-chip-row">
                     <span class="dashboard-chip">🛡️ AI-assisted protection</span>
                     <span class="dashboard-chip">⚡ Five analysis modules</span>
